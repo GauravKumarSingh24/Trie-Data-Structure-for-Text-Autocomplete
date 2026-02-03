@@ -1,0 +1,4 @@
+# Trie Autocomplete Project - Dependencies
+# Python 3.8+ required
+
+pytest>=7.0.0

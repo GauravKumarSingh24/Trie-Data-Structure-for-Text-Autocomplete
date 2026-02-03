@@ -1,0 +1,87 @@
+the 50
+this 45
+that 43
+their 41
+there 40
+then 40
+them 39
+these 38
+they 37
+theory 15
+theme 14
+thermal 13
+therapist 12
+therapy 11
+
+hello 30
+help 28
+helpful 26
+helper 24
+helmet 22
+held 20
+holding 18
+hold 16
+
+data 35
+database 34
+dataset 33
+datascience 32
+datatype 31
+datacenter 30
+date 29
+
+app 36
+apple 35
+application 34
+apply 33
+applied 32
+appoint 31
+appointment 30
+
+pro 37
+program 36
+programming 35
+progress 34
+project 33
+promise 32
+process 31
+processor 30
+
+python 40
+pycharm 20
+pyramid 15
+
+web 38
+website 37
+webapp 36
+webpage 35
+webserver 34
+
+test 39
+testing 38
+tester 37
+testcase 36
+
+# Extra sample words (kept from original corpus)
+algorithm 70
+artificial 50
+intelligence 60
+machine 80
+learning 90
+computer 75
+code 85
+coding 65
+software 70
+development 80
+developer 60
+design 55
+debugging 45
+deploy 40
+documentation 35
+health 70
+healthy 45
+text 50
+technology 75
+work 85
+world 55
+word 40
